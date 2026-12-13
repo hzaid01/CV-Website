@@ -353,7 +353,6 @@ const JOURNEY = [
   { when: "2026", role: "Creator", what: "BuildMeLeads", note: "Open-source lead engine: Google Maps scraping, profile-gap detection, Groq-written outreach with send safeguards." },
   { when: "2026", role: "Creator", what: "Document Cleaner", note: "Electron + Python desktop app with Windows and Linux installers." },
   { when: "Feb 2026 — Now", role: "Founder & Developer", what: "JARVIS", note: "Open-source AI assistant: local LLM, wake word, live system monitoring." },
-  { when: "May — Jun 2026", role: "Developer", what: "UniConnect", note: "B2B LMS for Pakistani universities with live video, built in ~15 days." },
   { when: "Jan — Nov 2025", role: "Founder & Developer", what: "ValoraTrade", note: "Crypto signal platform on Google Cloud Run with risk controls and a kill switch." },
   { when: "Expected 2028", role: "BS Computer Science", what: "UMT, Lahore", note: "Studying computer science while shipping real products." },
 ];
