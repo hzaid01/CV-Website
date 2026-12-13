@@ -350,6 +350,7 @@ export const Craft = () => (
 /* ---------------- 6. Always building ---------------- */
 
 const JOURNEY = [
+  { when: "2026", role: "Creator", what: "Disk Monitor", note: "Rust + Tauri Windows tool: names background downloads, tracks C: free space over time, ~20 MB RAM." },
   { when: "2026", role: "Creator", what: "BuildMeLeads", note: "Open-source lead engine: Google Maps scraping, profile-gap detection, Groq-written outreach with send safeguards." },
   { when: "2026", role: "Creator", what: "Document Cleaner", note: "Electron + Python desktop app with Windows and Linux installers." },
   { when: "Feb 2026 — Now", role: "Founder & Developer", what: "JARVIS", note: "Open-source AI assistant: local LLM, wake word, live system monitoring." },
