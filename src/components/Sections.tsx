@@ -8,9 +8,9 @@ import {
 import {
   FaBroom,
   FaChartLine,
+  FaHardDrive,
   FaMagnifyingGlassLocation,
   FaRobot,
-  FaVideo,
 } from "react-icons/fa6";
 import {
   SiDocker,
@@ -90,12 +90,15 @@ const PROJECTS: Project[] = [
     code: "https://github.com/hzaid01/AI-watermark-remover",
   },
   {
-    title: "UniConnect",
-    kind: "B2B LMS with live video, built in about 15 days",
+    title: "Disk Monitor",
+    kind: "Windows tool that names background downloads and tracks where C: space went",
     year: "2026",
-    tags: ["full"],
-    stack: ["React", "Firebase", "WebRTC"],
-    icon: <FaVideo />,
+    tags: ["desktop", "oss"],
+    stack: ["Rust", "Tauri", "React", "SQLite"],
+    icon: <FaHardDrive />,
+    link: "https://hzaid01.github.io/Disk-Monitor/",
+    linkLabel: "Live site",
+    code: "https://github.com/hzaid01/Disk-Monitor",
   },
 ];
 
