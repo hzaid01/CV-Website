@@ -24,6 +24,7 @@ import {
   SiPython,
   SiPytorch,
   SiReact,
+  SiRust,
   SiTypescript,
   SiWebrtc,
 } from "react-icons/si";
@@ -190,6 +191,7 @@ const STACK = [
   { name: "Firebase", icon: <SiFirebase /> },
   { name: "WebRTC", icon: <SiWebrtc /> },
   { name: "TypeScript", icon: <SiTypescript /> },
+  { name: "Rust", icon: <SiRust /> },
   { name: "PyTorch", icon: <SiPytorch /> },
   { name: "Docker", icon: <SiDocker /> },
   { name: "Git", icon: <SiGit /> },
@@ -219,6 +221,7 @@ const MILESTONES = [
   { year: "2026", what: "BuildMeLeads released open source (MIT)", detail: "Self-hostable alternative to paid lead-gen SaaS" },
   { year: "2026", what: "Document Cleaner shipped installers", detail: "Windows x64 installer · Linux .deb" },
   { year: "2026", what: "JARVIS released open source", detail: "Local LLM via Ollama · wake word · voice I/O" },
+  { year: "2026", what: "Disk Monitor shipped for Windows", detail: "Rust + Tauri · names background downloads · ~20 MB RAM" },
 ];
 
 export const Results = () => (
